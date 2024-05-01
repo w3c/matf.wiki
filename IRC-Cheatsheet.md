@@ -57,6 +57,6 @@ open the queue # Open queue
 5. `zakim, bye`
 6. Update W3 Calendar with minutes URL
 7. Forward minutes URL to mailing list
-```
+
 
 More documentation available at: [Zakim IRC Teleconference Agent](https://www.w3.org/2001/12/zakim-irc-bot.html)
