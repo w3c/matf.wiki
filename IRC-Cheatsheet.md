@@ -1,7 +1,7 @@
 ## Start meeting
 
 ```bash
-/invite zakim #matf 
+/invite zakim #matf
 Zakim, start meeting
 Zakim, this is MATF <date>
 ```
