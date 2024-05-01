@@ -18,7 +18,7 @@ open agendum <number> # Open specific agenda item for discussion
 ## Select scribe
 
 ```bash
-nominate a scribe # Randomly selects a minute-taker
+Zakim, nominate a scribe # Randomly selects a minute-taker
 scribe: <name> # Set scribe
 ```
 
