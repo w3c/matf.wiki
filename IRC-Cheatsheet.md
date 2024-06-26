@@ -4,6 +4,7 @@
 /invite zakim #matf
 Zakim, start meeting
 Zakim, this is MATF <date>
+Meeting: MATF <date>
 ```
 
 ## Add to agenda
