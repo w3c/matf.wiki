@@ -19,6 +19,8 @@ Resources are sorted alphabetically by author.
 |MobA11y|[MobA11y Mobile Accessibility Blog](https://moba11y.com/blog/)|
 |Orange|[Orange mobile accessibility guidelines](https://a11y-guidelines.orange.com/en/mobile/)|
 |React Native|[React Native Accessibility](https://reactnative.dev/docs/accessibility)|
+|Steve Faulkner|[WCAG (Level A) BANG for your APP A11Y BUCK](https://html5accessibility.com/stuff/2024/07/08/wcag-level-a-bang-for-your-app-a11y-buck/)
+|Steve Faulkner|[WCAG (Level AA) BANG for your APP A11Y BUCK](https://html5accessibility.com/stuff/2024/07/09/peaky-wcag-level-aa-bang-for-your-app-a11y-buck/)|
 |T-Mobile|[Native app accessibility checklist](https://www.magentaa11y.com/native/)|
 
 > [!NOTE]  
