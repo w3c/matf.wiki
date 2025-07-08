@@ -16,7 +16,11 @@ To enable effective project management, the following has been configured:
   * Roadmap - A roadmap view displaying issues with `Type=Task` by start/end date
   * My items - A list view displaying issues with `Type=Task` assigned to you
 ## Creating Issues
-* All items with `Type=Task` should be created as sub-issues to a parent Definition or Success Criterion, following this naming convention:
-  * For Success Criterion: "SUB - 2.4.2 - Page Titled - _Issue Description_"
-  * For Definitions: "SUB - Definition of "keyboard interface" - _Issue Description_"
-* All parent Definition or Success Criterion issues should be created with `Type=Feature`, making them easier to find in the [Issues list](https://github.com/w3c/matf/issues).
+* Issues for a single Definition or Success Criterion should be set to `Type=Feature`. This makes it easier to find all parent issues in the [Issues list](https://github.com/w3c/matf/issues).
+* All "todo" items should be created as sub-issues to a parent Definition or Success Criterion issue.
+  * Set the type to `Type=Task`
+  * Follow this naming convention:
+     * For Success Criterion: "SUB - 2.4.2 - Page Titled - _Issue Description_"
+     * For Definitions: "SUB - Definition of "keyboard interface" - _Issue Description_"
+
+
