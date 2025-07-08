@@ -34,7 +34,7 @@ To enable effective project management within MATF, the following GitHub configu
      * Blocked by: Issue #
      * Blocking: Issue #
 
-### How to Use
+## How to Use
 
 * After meetings, create sub-issues under the relevant parent issue instead of listing actions in meeting notes
 * Assign Features and Tasks (parents issues and sub-issues) to team members
