@@ -24,11 +24,12 @@ To enable effective project management within MATF, review the configuration and
   * For Definitions: 'SUB - Definition of "keyboard interface" - _Issue Description_'
 
 ## Issue Labels
+* The `definition` label should be applied to any Definition
 * The `blocked` and `blocking` [labels](https://github.com/w3c/matf/issues/labels) can be used indicate a dependency between issues:
   * `blocked` = this issue is blocked by another issue
   * `blocking` = this issue is blocking another issue
   * When using these labels, you should also provide a link to the related issue in the Issue Description.
      * Blocked by: Issue #
      * Blocking: Issue #
-* The `definition` label should be applied to any Definition
+
 
