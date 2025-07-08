@@ -1,0 +1,16 @@
+# GitHub Configuration for MATF Project Management
+To enable effective project management, the following has been configured:
+* The GitHub Project[Auto-add to project](https://github.com/orgs/w3c/projects/147/workflows/48237473) Workflow is on and configured to add any item with `Type=Task` to the project. This causes these items to display on the [Project Board](https://github.com/orgs/w3c/projects/147).
+* Two [labels](https://github.com/w3c/matf/issues/labels) can be used to indicate blocking issues:
+  * blocked = this issue is blocked by another issue
+  * blocking = this issue is blocking another issue
+* All items with `Type=Task` should be created as sub-issues to a parent Definition or Success Criterion, following this naming convention:
+  * For Success Criterion: "SUB - 2.4.2 - Page Titled - _Issue Description_"
+  * For Definitions: "SUB - Definition of "keyboard interface" - _Issue Description_"
+* All Definition or Success Criterion should be created with the `Type=Feature`, making them easier to find in the [Issues list](https://github.com/w3c/matf/issues).
+* The [Project Board](https://github.com/orgs/w3c/projects/147) has the following tabs:
+  * Backlog - A Kanban board displaying all issues with `Type=Task` and their current status (Todo, In Progress, For Discussion, Ready for Vote, Done)
+  * Parent issue view - A Kanban board displaying all issues with `Type=Task` grouped under their parent Definition or Success Criterion.
+  * Team capacity - A list view displaying issues assigned to each team member
+  * Roadmap - A roadmap view displaying issues by start/end date
+  * My items - A list view displaying issues assigned to you
