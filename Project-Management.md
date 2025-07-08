@@ -1,5 +1,5 @@
 # GitHub Configuration
-To enable effective project management within MATF, review the configuration and instructions for creating issues below.
+To enable effective project management within MATF, the following configuration is being used.
 
 ## Project Board
 * The GitHub Project[Auto-add to project](https://github.com/orgs/w3c/projects/147/workflows/48237473) Workflow is on and configured to add any item with `Type=Task` to the project. This causes these items to display on the [Project Board](https://github.com/orgs/w3c/projects/147).
