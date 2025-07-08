@@ -15,7 +15,7 @@ To enable effective project management within MATF, review the configuration and
   * Roadmap - A roadmap view displaying issues with `Type=Task` by start/end date
   * My items - A list view displaying issues with `Type=Task` assigned to you
 ## Labels
-* The `blocked` and `blocking` [labels](https://github.com/w3c/matf/issues/labels) can be used indicate a blocking/blocked relationship between two issues:
+* The `blocked` and `blocking` [labels](https://github.com/w3c/matf/issues/labels) can be used indicate a dependency between issues:
   * `blocked` = this issue is blocked by another issue
   * `blocking` = this issue is blocking another issue
   * When using these labels, you should also provide a link to the related issue in the Issue Description.
