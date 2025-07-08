@@ -30,5 +30,5 @@ To enable effective project management within MATF, review the configuration and
   * When using these labels, you should also provide a link to the related issue in the Issue Description.
      * Blocked by: Issue #
      * Blocking: Issue #
-* The `definition` label should be applied to any definition
+* The `definition` label should be applied to any Definition
 
