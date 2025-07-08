@@ -2,8 +2,8 @@
 To enable effective project management within MATF, the following GitHub configuration is being used.
 
 ## Project Board
-* The GitHub Project[Auto-add to project](https://github.com/orgs/w3c/projects/147/workflows/48237473) Workflow is on and configured to add any item with `Type=Task` to the project. This causes these items to display on the [Project Board](https://github.com/orgs/w3c/projects/147).
-* The [Project Board](https://github.com/orgs/w3c/projects/147) has the following tabs:
+* The GitHub Project [Auto-add to project](https://github.com/orgs/w3c/projects/147/workflows/48237473) Workflow is on and configured to add any item with `Type=Task` to the project. This causes these items to display on the [Project Board](https://github.com/orgs/w3c/projects/147).
+* The [Project Board](https://github.com/orgs/w3c/projects/147) has the following tabs (views):
   * Backlog - A Kanban board displaying all issues with `Type=Task` and their current status:
      * To Do – Item hasn’t been started
      * In Progress – Currently being worked on
@@ -14,6 +14,8 @@ To enable effective project management within MATF, the following GitHub configu
   * Team capacity - A list view displaying issues with `Type=Task` assigned to each team member
   * Roadmap - A roadmap view displaying issues with `Type=Task` by start/end date
   * My items - A list view displaying issues with `Type=Task` assigned to you
+
+⚠️ Note: Only issues that are linked to the MATF project will appear in the views above. 
 
 ## Issue Types and Naming
 * Issues for a single Definition or Success Criterion should be set to `Type=Feature`. This makes it easier to find all parent issues in the [Issues list](https://github.com/w3c/matf/issues). Definitions and Success Criteria should follow this naming convention:
@@ -32,4 +34,8 @@ To enable effective project management within MATF, the following GitHub configu
      * Blocked by: Issue #
      * Blocking: Issue #
 
+### How to Use
+
+* After meetings, create sub-issues under the relevant parent issue instead of listing actions in meeting notes
+* Assign Features and Tasks (parents issues and sub-issues) to team members
 
