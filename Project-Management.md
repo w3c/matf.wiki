@@ -14,4 +14,4 @@ To enable effective project management, the following has been configured:
 * All items with `Type=Task` should be created as sub-issues to a parent Definition or Success Criterion, following this naming convention:
   * For Success Criterion: "SUB - 2.4.2 - Page Titled - _Issue Description_"
   * For Definitions: "SUB - Definition of "keyboard interface" - _Issue Description_"
-* All Definition or Success Criterion should be created with the `Type=Feature`, making them easier to find in the [Issues list](https://github.com/w3c/matf/issues).
+* All parent Definition or Success Criterion issues should be created with `Type=Feature`, making them easier to find in the [Issues list](https://github.com/w3c/matf/issues).
