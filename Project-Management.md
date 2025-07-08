@@ -15,9 +15,12 @@ To enable effective project management within MATF, review the configuration and
   * Roadmap - A roadmap view displaying issues with `Type=Task` by start/end date
   * My items - A list view displaying issues with `Type=Task` assigned to you
 ## Labels
-* Two [labels](https://github.com/w3c/matf/issues/labels) can be used together to indicate blocking issues:
+* The `blocked` and `blocking` [labels](https://github.com/w3c/matf/issues/labels) can be used indicate a blocking/blocked relationship between two issues:
   * `blocked` = this issue is blocked by another issue
   * `blocking` = this issue is blocking another issue
+  * When using these labels, you should also provide a link to the related issue in the Issue Description.
+     * Blocked by: Issue #
+     * Blocking: Issue #
 * The `definition` label should be applied to any definition
 ## How to Create a New Issue
 * Issues for a single Definition or Success Criterion should be set to `Type=Feature`. This makes it easier to find all parent issues in the [Issues list](https://github.com/w3c/matf/issues).
