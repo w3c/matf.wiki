@@ -5,7 +5,12 @@ To enable effective project management, the following has been configured:
   * blocked = this issue is blocked by another issue
   * blocking = this issue is blocking another issue
 * The [Project Board](https://github.com/orgs/w3c/projects/147) has the following tabs:
-  * Backlog - A Kanban board displaying all issues with `Type=Task` and their current status (Todo, In Progress, For Discussion, Ready for Vote, Done)
+  * Backlog - A Kanban board displaying all issues with `Type=Task` and their current status:
+     * To Do – Item hasn’t been started
+     * In Progress – Currently being worked on
+     * For discussion – Items with diverging feedback that need discussion in a meeting
+     * Ready for vote – Queued for group vote
+     * Done – Completed (merged, closed, or resolved otherwise)
   * Parent issue view - A Kanban board displaying all issues with `Type=Task` grouped under their parent Definition or Success Criterion.
   * Team capacity - A list view displaying issues with `Type=Task` assigned to each team member
   * Roadmap - A roadmap view displaying issues with `Type=Task` by start/end date
