@@ -2,8 +2,8 @@
 To enable effective project management, the following has been configured:
 * The GitHub Project[Auto-add to project](https://github.com/orgs/w3c/projects/147/workflows/48237473) Workflow is on and configured to add any item with `Type=Task` to the project. This causes these items to display on the [Project Board](https://github.com/orgs/w3c/projects/147).
 * Two [labels](https://github.com/w3c/matf/issues/labels) can be used to indicate blocking issues:
-  * blocked = this issue is blocked by another issue
-  * blocking = this issue is blocking another issue
+  * `blocked` = this issue is blocked by another issue
+  * `blocking` = this issue is blocking another issue
 * The [Project Board](https://github.com/orgs/w3c/projects/147) has the following tabs:
   * Backlog - A Kanban board displaying all issues with `Type=Task` and their current status:
      * To Do – Item hasn’t been started
