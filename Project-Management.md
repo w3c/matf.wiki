@@ -18,7 +18,7 @@ To enable effective project management, the following has been configured:
 ## Creating Issues
 * Issues for a single Definition or Success Criterion should be set to `Type=Feature`. This makes it easier to find all parent issues in the [Issues list](https://github.com/w3c/matf/issues).
 * All "todo" items should be created as sub-issues to a parent Definition or Success Criterion issue.
-  * Set the type to `Type=Task`
+  * Set the type to `Type=Task` so it appears on the [Project Board](https://github.com/orgs/w3c/projects/147).
   * Follow this naming convention:
      * For Success Criterion: "SUB - 2.4.2 - Page Titled - _Issue Description_"
      * For Definitions: "SUB - Definition of "keyboard interface" - _Issue Description_"
